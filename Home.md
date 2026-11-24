@@ -19,6 +19,7 @@
 | 报告 | 摘要 | 完整报告 |
 | --- | --- | --- |
 | 🚀 性能基准 | [Benchmarks](Benchmarks) | [https://thun-res.github.io/vlink/bench/](https://thun-res.github.io/vlink/bench/) |
+| VLink 2.4.0 与 ROS 2 Humble 基准评测 | — | [在线查看](https://thun-res.github.io/vlink/perf/vlink_vs_ros2_report.html) |
 | 🧪 代码覆盖率 | [Coverage](Coverage) | [https://thun-res.github.io/vlink/coverage/](https://thun-res.github.io/vlink/coverage/) |
 
 ## 🧭 资源
@@ -30,4 +31,4 @@
 
 ---
 
-_🕒 更新于 `1793889979dd9b66fcdb20fba61ebadf3e5888d7`。_
+_🕒 更新于 `7bc7a5cf24394feb2a02cc54aaa398cc24d2fd56`。_
