@@ -4,7 +4,7 @@
 
 一套类型安全的统一 API 覆盖进程内、共享内存、车载以太网与跨机网络，更换通信后端仅需修改 URL 前缀，业务代码无需改动。
 
-当前支持 **10 种传输后端**、**15 种序列化格式**、**3 种通信模型**与 **6 个核心原语**，并提供安全加密、录制回放、服务发现、命令行工具及 Foxglove / Rerun 可视化桥接。
+当前支持 **11 种传输后端**、**15 种序列化格式**、**3 种通信模型**与 **6 个核心原语**，并提供安全加密、录制回放、服务发现、命令行工具及 Foxglove / Rerun 可视化桥接。
 
 ## 📚 文档
 
@@ -19,7 +19,7 @@
 | 报告 | 摘要 | 完整报告 |
 | --- | --- | --- |
 | 🚀 性能基准 | [Benchmarks](Benchmarks) | [https://thun-res.github.io/vlink/bench/](https://thun-res.github.io/vlink/bench/) |
-| VLink 2.4.0 与 ROS 2 Humble 基准评测 | — | [在线查看](https://thun-res.github.io/vlink/perf/vlink_vs_ros2_report.html) |
+| VLink 2.5.0 与 ROS 2 Humble 基准评测 | — | [在线查看](https://thun-res.github.io/vlink/perf/vlink_vs_ros2_report.html) |
 | 🧪 代码覆盖率 | [Coverage](Coverage) | [https://thun-res.github.io/vlink/coverage/](https://thun-res.github.io/vlink/coverage/) |
 
 ## 🧭 资源
@@ -31,4 +31,4 @@
 
 ---
 
-_🕒 更新于 `0217040b4be05ebdab8c0df5e10dd1647e5e0e73`。_
+_🕒 更新于 `3852fa1be899e56f500136441809ffff76f7105c`。_
